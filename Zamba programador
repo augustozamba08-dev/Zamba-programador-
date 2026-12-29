@@ -242,3 +242,213 @@ footer p {
 
 </body>
 </html>
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minha Página Pessoal</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f4f8;
+  color: #263248;
+  line-height: 1.7;
+}
+
+header {
+  background: #101d35;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+nav {
+  background: #1c3152;
+  text-align: center;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.perfil {
+  background: white;
+  text-align: center;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px #00000015;
+}
+
+.perfil img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #d5b66b;
+  margin-bottom: 15px;
+}
+
+h1, h2 {
+  color: #101d35;
+}
+
+.perfil h2 {
+  font-size: 27px;
+}
+
+.perfil p {
+  color: #bd984a;
+  font-weight: bold;
+}
+
+section {
+  background: white;
+  padding: 25px;
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #00000010;
+}
+
+section h2 {
+  margin-bottom: 12px;
+  border-bottom: 2px solid #d5b66b;
+  padding-bottom: 8px;
+}
+
+a.botao {
+  display: inline-block;
+  background: #101d35;
+  color: white;
+  padding: 10px 20px;
+  margin-top: 12px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+footer {
+  background: #101d35;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+@media(max-width: 600px) {
+  nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+
+  .container {
+    padding: 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>MINHA PÁGINA PESSOAL</h1>
+  <p>Conhecimento, dedicação e profissionalismo</p>
+</header>
+
+<nav>
+  <a href="#inicio">Início</a>
+  <a href="#sobre">Sobre mim</a>
+  <a href="#objetivos">Objetivos</a>
+  <a href="#contactos">Contactos</a>
+</nav>
+
+<div class="container">
+
+  <div class="perfil" id="inicio">
+    <img src="foto.jpg" alt="Minha fotografia">
+
+    <h2>SEU NOME COMPLETO</h2>
+    <p>Estudante | Futuro Profissional</p>
+
+    <br>
+    <p>
+      Bem-vindo à minha página pessoal!
+      É um prazer receber a sua visita.
+    </p>
+  </div>
+
+  <section id="sobre">
+    <h2>Sobre mim</h2>
+
+    <p>
+      Sou um estudante dedicado e interessado
+      em adquirir novos conhecimentos.
+      Tenho interesse pela informática,
+      tecnologia e desenvolvimento pessoal.
+    </p>
+  </section>
+
+  <section id="objetivos">
+    <h2>Meus objetivos</h2>
+
+    <p>
+      O meu objetivo é desenvolver competências,
+      aprender novas tecnologias e preparar-me
+      para alcançar grandes oportunidades
+      no mundo profissional.
+    </p>
+  </section>
+
+  <section>
+    <h2>Site recomendado</h2>
+
+    <p>
+      Visite este site para conhecer mais
+      sobre tecnologia e aprendizagem.
+    </p>
+
+    <a class="botao"
+       href="https://www.google.com"
+       target="_blank">
+       Visitar site
+    </a>
+  </section>
+
+  <section id="contactos">
+    <h2>Meus contactos</h2>
+
+    <p><strong>Telefone:</strong> Seu número</p>
+    <p><strong>E-mail:</strong> Seu e-mail</p>
+    <p><strong>Localização:</strong> Angola</p>
+  </section>
+
+</div>
+
+<footer>
+  <p>2026 Minha Página Pessoal</p>
+  <p>Desenvolvido com HTML e CSS</p>
+</footer>
+
+</body>
+</html>
