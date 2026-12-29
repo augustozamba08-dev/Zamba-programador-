@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Minha Página Profissional</title>
+
+<style>
+
+/* CONFIGURAÇÃO GERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eef2f7;
+    font-family: Arial, sans-serif;
+    color: #26364d;
+}
+
+/* CABEÇALHO */
+header {
+    background: linear-gradient(120deg, #071b36, #164477);
+    color: white;
+    text-align: center;
+    padding: 45px 15px;
+    border-bottom: 6px solid #d6aa45;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 17px;
+    color: #dce8f5;
+}
+
+/* CONTEÚDO */
+.container {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 15px;
+}
+
+/* APRESENTAÇÃO */
+.apresentacao {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px #00000012;
+}
+
+.apresentacao h2 {
+    color: #164477;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.apresentacao p {
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* TRÊS CAIXAS */
+.caixas {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-bottom: 35px;
+}
+
+.caixa {
+    padding: 25px;
+    border-radius: 13px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 5px 15px #00000020;
+}
+
+.caixa h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.caixa p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* CAIXA 1 */
+.caixa1 {
+    background: #164477;
+    width: 220px;
+    min-height: 180px;
+}
+
+/* CAIXA 2 */
+.caixa2 {
+    background: #168568;
+    width: 260px;
+    min-height: 210px;
+}
+
+/* CAIXA 3 */
+.caixa3 {
+    background: #bd8730;
+    width: 300px;
+    min-height: 240px;
+}
+
+/* MENSAGEM */
+.boasvindas {
+    background: #ffffff;
+    border-left: 7px solid #d6aa45;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.boasvindas h2 {
+    color: #164477;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.boasvindas p {
+    font-size: 18px;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+/* RODAPÉ */
+footer {
+    background: #071b36;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    .caixa {
+        width: 100%;
+        min-height: auto;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>MINHA PÁGINA PROFISSIONAL</h1>
+    <p>Bem-vindo ao meu espaço digital</p>
+</header>
+
+<main class="container">
+
+    <section class="apresentacao">
+        <h2>Sobre a Minha Página</h2>
+
+        <p>
+            Esta página foi criada utilizando a linguagem HTML
+            e CSS, com o objectivo de apresentar conhecimentos
+            sobre desenvolvimento de páginas web.
+        </p>
+
+        <p>
+            Foram aplicadas cores, diferentes tipos de letras,
+            tamanhos de textos e três caixas com dimensões
+            e cores diferentes.
+        </p>
+    </section>
+
+    <section class="caixas">
+
+        <div class="caixa caixa1">
+            <h3>Caixa Azul</h3>
+            <p>
+                Esta caixa apresenta a cor azul
+                e possui dimensões pequenas.
+            </p>
+        </div>
+
+        <div class="caixa caixa2">
+            <h3>Caixa Verde</h3>
+            <p>
+                Esta caixa apresenta a cor verde
+                e possui dimensões médias.
+            </p>
+        </div>
+
+        <div class="caixa caixa3">
+            <h3>Caixa Dourada</h3>
+            <p>
+                Esta caixa apresenta a cor dourada
+                e possui dimensões maiores.
+            </p>
+        </div>
+
+    </section>
+
+    <section class="boasvindas">
+        <h2>Mensagem de Boas-vindas</h2>
+
+        <p>
+            Seja bem-vindo à minha página!
+            É um prazer apresentar este trabalho,
+            desenvolvido com dedicação, criatividade
+            e conhecimentos de programação web.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>Projeto Académico de Desenvolvimento Web</p>
+    <p>HTML5 | CSS3</p>
+    <p>© 2026 - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
